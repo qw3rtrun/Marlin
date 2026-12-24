@@ -161,11 +161,6 @@
     #define LCD_PINS_DC                DOGLCD_A0
     #define LCD_RESET_PIN                   -1    // OLED RES goes to EXP1 pin 4 (board reset)
 
-    // Marlin also compiles its I2C OLED driver for this display type and needs these names.
-    // The display runs on software SPI, so that driver is never called.
-    #define DOGLCD_SCL_PIN            DOGLCD_SCK
-    #define DOGLCD_SDA_PIN           DOGLCD_MOSI
-
   #elif ENABLED(MKS_MINI_12864)
 
     // MKS MINI12864 V1 / V2. Uses the SD card's bus and different wiring from the OLED.
