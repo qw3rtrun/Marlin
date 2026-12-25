@@ -698,6 +698,8 @@
   #include "stm32f1/pins_ATOMSTACK_FB5_V2.h"        // STM32F1                              env:STM32F103RC_atomstack
 #elif MB(ZORTRAX_M200)
   #include "stm32f1/pins_ZORTRAX_M200.h"            // STM32F1                              env:STM32F103VC_zortrax_m200
+#elif MB(ET4000_PLUS)
+  #include "stm32f1/pins_ET4000_PLUS.h"             // STM32F1                              env:ET4000_PLUS
 
 //
 // ARM Cortex-M4F
