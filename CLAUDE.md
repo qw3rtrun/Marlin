@@ -39,7 +39,8 @@ Profiles: `simulation` (BOARD_SIMULATED), `NoviS3D/config.ini` (MKS Robin Lite),
 
 ## Branches
 
-- `bugfix-2.1.x-cfg` is this fork's default branch. It holds the fork-local machine and simulator configuration, and fork work branches from and merges back into it.
+- `bugfix-2.1.x-cfg` is this fork's default branch. It holds the fork-local machine and simulator configuration.
+- Do all fork work directly on `bugfix-2.1.x-cfg`: commit and push there. Don't create feature branches or open PRs for fork work.
 - `bugfix-2.1.x` mirrors upstream (MarlinFirmware/Marlin). Branch upstream PRs from it, and keep the fork's machine configs, `config.ini` choices and `ini/native.ini` Windows tweaks out of them.
 
 ## Code conventions that bite
