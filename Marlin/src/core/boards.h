@@ -423,6 +423,7 @@
 #define BOARD_SPRINGER_CONTROLLER     5070  // ORCA 3D SPRINGER Modular Controller (STM32F103VC)
 #define BOARD_ATOMSTACK_FB5_V2        5071  // Atomstack FB5 V2.0 (STM32F103RCT6)
 #define BOARD_ZORTRAX_M200            5072  // Zortrax M200/M300 (STM32F103VC)
+#define BOARD_ET4000_PLUS             5073  // EasyThreeD ET4000+ (STM32F103RC)
 
 //
 // ARM Cortex-M4F
